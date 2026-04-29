@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" --max-time 10 https://agua.x10.mx/api/users/register)"
+    ]
+  }
+}
